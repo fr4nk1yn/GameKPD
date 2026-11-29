@@ -9,6 +9,7 @@ A contoured, left-hand gaming keypad with 17 Cherry MX keys, a 0.91" OLED and an
 - **Display:** 0.91" 128×32 SSD1306 OLED (logo + animation, LED effects menu)
 - **Lighting:** 74-LED FCOB strip in a translucent PETG ring, so the case looks like it floats
 - **Size:** 147.5 × 118 × 38 mm
+- **Palm rest:** optional, in its own repo: [GameKPD-palm-rest](https://github.com/fr4nk1yn/GameKPD-palm-rest)
 
 ## Repository layout
 
@@ -31,6 +32,7 @@ Everything needed to build one, without the source. **[Download the build kit (z
 | Switch fit test (optional) | [`7_switch_coupon.3mf`](case/print/projects/7_switch_coupon.3mf), [`7b_switch_coupon_tilted.3mf`](case/print/projects/7b_switch_coupon_tilted.3mf) | PLA |
 | Keycaps | [`resin_plate_mono2.stl`](case/keycaps/out/resin_plate_mono2.stl) (all 17 + 2 spares), stem test [`stem_fit_test.stl`](case/keycaps/out/stem_fit_test.stl) | Resin (Photon Mono 2) |
 | Firmware | [`gamepad17_rev3_default.uf2`](firmware/gamepad17_rev3_default.uf2) | RP2040-Zero |
+| Palm rest (optional) | Separate repo: **[GameKPD-palm-rest](https://github.com/fr4nk1yn/GameKPD-palm-rest)** ([download](https://github.com/fr4nk1yn/GameKPD-palm-rest/releases/latest)). A frame that holds a gel wrist rest in front of the keypad | PLA |
 
 Other printers: the plain STLs are in [`case/print/parts/`](case/print/parts/) and the single caps in [`case/keycaps/out/`](case/keycaps/out/). Bambu Studio presets are in [`case/print/presets/`](case/print/presets/).
 
