@@ -1,0 +1,187 @@
+{
+ "flat_parts": {
+  "deck_inlay_mm": [
+   15.7,
+   35.22,
+   1.2
+  ],
+  "oled_window_mm": [
+   30.0,
+   13.0,
+   1.0
+  ]
+ },
+ "plates": {
+  "1_case_tilted": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Case Tilted 0.16mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "charcoal; pinky side up 30 deg on a snap-off teardrop frame (recommended)",
+   "time": "8h 57m 28s",
+   "grams": 123.1,
+   "size_mm": [
+    126.1,
+    134.6,
+    84.1
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 8902
+  },
+  "1b_case_upright": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Case 0.16mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "charcoal; upright (faster, more visible layer lines on the top)",
+   "time": "5h 19m 32s",
+   "grams": 76.9,
+   "size_mm": [
+    147.5,
+    118.0,
+    27.6
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 4143
+  },
+  "2_bottom": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Bottom 0.20mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "black or charcoal",
+   "time": "55m 24s",
+   "grams": 25.4,
+   "size_mm": [
+    139.3,
+    109.9,
+    8.4
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "3_glow_ring": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Glow Ring 0.16mm @BBL A1M",
+   "filament": "AMOLEN PETG Transparent @BBL A1M",
+   "colour": "AMOLEN transparent PETG",
+   "time": "38m 56s",
+   "grams": 9.9,
+   "size_mm": [
+    146.2,
+    116.8,
+    5.9
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "4_deck_inlay": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Inlay 0.12mm @BBL A1M",
+   "filament": "Bambu PLA Basic @BBL A1M|#FF6A13;SUNLU PLA Matte @BBL A1M|#3A3D42",
+   "colour": "orange inlay + charcoal lettering (AMS lite)",
+   "time": "13m 43s",
+   "grams": 2.0,
+   "size_mm": [
+    15.7,
+    35.2,
+    1.2
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "4b_deck_inlay_single": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Inlay 0.12mm @BBL A1M",
+   "filament": "Bambu PLA Basic @BBL A1M|#FF6A13",
+   "colour": "orange, pause at the lettering -> swap to charcoal",
+   "time": "4m 57s",
+   "grams": 0.9,
+   "size_mm": [
+    15.7,
+    35.2,
+    1.6
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "5_oled_window": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Inlay 0.12mm @BBL A1M",
+   "filament": "Bambu PLA Basic @BBL A1M",
+   "colour": "black (or laser-cut smoked acrylic)",
+   "time": "3m 10s",
+   "grams": 0.6,
+   "size_mm": [
+    30.0,
+    13.0,
+    1.0
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "8_oled_clamp": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Bottom 0.20mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "any colour (hidden); 2 x M2.5 x 6 self-tapping",
+   "time": "4m 59s",
+   "grams": 1.3,
+   "size_mm": [
+    24.0,
+    17.3,
+    4.5
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 0
+  },
+  "7_switch_coupon": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Case 0.16mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "same filament as the case",
+   "time": "20m 21s",
+   "grams": 6.9,
+   "size_mm": [
+    57.1,
+    24.5,
+    18.3
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 78
+  },
+  "7b_switch_coupon_tilted": {
+   "ok": true,
+   "message": "Success.",
+   "process": "Keypad Case 0.16mm @BBL A1M",
+   "filament": "SUNLU PLA Matte @BBL A1M",
+   "colour": "same filament as the case; pads at 62 deg",
+   "time": "1h 5m 14s",
+   "grams": 14.9,
+   "size_mm": [
+    57.1,
+    39.0,
+    23.4
+   ],
+   "fits_a1_mini": true,
+   "warning": "",
+   "support_s": 1264
+  }
+ },
+ "total_grams": 262
+}

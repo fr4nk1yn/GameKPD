@@ -1,0 +1,207 @@
+{
+ "web_triangles": 13983,
+ "bosses_skipped": [],
+ "ring_relief_mm": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "strip_runs": 1,
+ "strip_run_lengths_mm": [
+  466.6
+ ],
+ "strip_run_starts_xy": [
+  [
+   49.5,
+   24.5
+  ]
+ ],
+ "strip_lay": {
+  "direction": "clockwise seen from above, starting at the thumb side of the USB opening",
+  "start_xy": [
+   75.8,
+   25.2
+  ],
+  "strip_ends_xy": "reaches the end",
+  "dark_back_wall_mm": 0.0,
+  "length_to_light_all_mm": 467.0
+ },
+ "pillars_xy": [
+  [
+   34.0,
+   -37.9
+  ]
+ ],
+ "pilot_depths_mm": [
+  7.0,
+  7.0,
+  7.0,
+  7.0,
+  7.0,
+  7.0
+ ],
+ "oled_clamp_boss_face_z_oled_frame": [
+  -7.62,
+  -6.69
+ ],
+ "oled_clamp_thread_mm": [
+  4.6,
+  4.2
+ ],
+ "oled_clamp_screws_oled_frame": [
+  [
+   -12.0,
+   -9.9
+  ],
+  [
+   6.0,
+   -9.9
+  ]
+ ],
+ "trimmed_above_top_mm3": 6.91,
+ "standoff_wall_to_screw_mm": [
+  0.5,
+  0.36,
+  0.4,
+  0.5,
+  0.44,
+  14.13
+ ],
+ "strip_back_to_thread_mm": [
+  1.0,
+  0.86,
+  0.9,
+  1.0,
+  0.94,
+  14.63
+ ],
+ "ring_min_thickness_mm": 1.9,
+ "tightest_cap_gaps": [
+  [
+   0.98,
+   "K23",
+   "K33"
+  ],
+  [
+   1.45,
+   "K33",
+   "K43"
+  ],
+  [
+   1.47,
+   "K31",
+   "K41"
+  ],
+  [
+   1.51,
+   "T1",
+   "T2"
+  ]
+ ],
+ "cap_vs_case_mm3": 0.0,
+ "switch_vs_case_mm3": 0.0,
+ "switch_vs_base_mm3": 0.0,
+ "switch_vs_ring_mm3": 0.0,
+ "switch_vs_strip_mm3": 0.0,
+ "strip_vs_case_mm3": 0.0,
+ "strip_vs_base_mm3": 0.0,
+ "ring_vs_case_mm3": 0.0,
+ "ring_vs_base_mm3": 0.0,
+ "case_vs_base_mm3": 0.0,
+ "mcu_board_vs_case_mm3": -0.0,
+ "mcu_wire_zone_vs_case_mm3": 0.0,
+ "mcu_bay_mm": {
+  "slot": [
+   18.0,
+   23.9
+  ],
+  "wire_space_past_far_end": 10.0,
+  "board_xy": [
+   54.1,
+   2.5,
+   72.1,
+   26.4
+  ]
+ },
+ "mcu_board_vs_base_mm3": 0.0,
+ "oled_board_vs_case_mm3": -0.0,
+ "oled_vs_switch_mm3": 0.0,
+ "lowest_switch_pin_above_base": 3.5,
+ "case_pieces": [
+  59798.1
+ ],
+ "case_status": "Error.NoError",
+ "case_genus": 22,
+ "size_mm": [
+  147.5,
+  118.0,
+  38.1
+ ],
+ "home_cap_top_above_desk": 34.5,
+ "volumes_cm3": {
+  "case": 59.8,
+  "base": 21.8,
+  "ring": 7.6,
+  "inlay": 0.6
+ },
+ "weight_pocket_cm3": 14.2,
+ "weight_fill_g": 71,
+ "bosses_xy": [
+  [
+   -34.7,
+   13.6
+  ],
+  [
+   -50.9,
+   -5.3
+  ],
+  [
+   -47.3,
+   -30.5
+  ],
+  [
+   67.2,
+   -40.3
+  ],
+  [
+   34.2,
+   18.7
+  ],
+  [
+   34.0,
+   -37.9
+  ]
+ ],
+ "screw": "M2.5 x 10 M2.5 pan-head self-tapping (PT / DIN 7981 style), x6 (thread engagement 4.9 mm)",
+ "taper_mm_min_max": [
+  0.01,
+  3.5
+ ],
+ "strip_length_mm": 467,
+ "strip_path_mm": 466.6,
+ "strip_unlit_mm": 0.0,
+ "strip_leds": 74,
+ "strip_cut_length_mm": 462.5,
+ "strip_max_current_A": 4.44,
+ "usb_centre_above_desk": 9.52,
+ "oled_window_mm": [
+  30.0,
+  13.0,
+  1.0
+ ],
+ "oled_clamp_vs_case_mm3": -0.0,
+ "oled_clamp_vs_switch_mm3": 0.0,
+ "oled_pilot_breakthrough_mm3": 0.0,
+ "triangles": {
+  "oled_clamp": 740,
+  "oled_clamp_print": 740,
+  "case": 65016,
+  "base": 25526,
+  "ring": 11330,
+  "inlay": 1412,
+  "badge": 1196,
+  "window": 12
+ }
+}

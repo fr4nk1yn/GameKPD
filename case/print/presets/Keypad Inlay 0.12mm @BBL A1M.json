@@ -1,0 +1,25 @@
+{
+    "bottom_shell_layers": "3",
+    "brim_type": "no_brim",
+    "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+    ],
+    "description": "v3 keypad deck inlay / OLED window: thin flat part, solid, ironed top. Two-colour badge uses the AMS lite; no prime tower (the A1 mini purges into its chute).",
+    "elefant_foot_compensation": "0.1",
+    "enable_prime_tower": "0",
+    "enable_support": "0",
+    "from": "User",
+    "inherits": "0.12mm Fine @BBL A1M",
+    "instantiation": "true",
+    "ironing_type": "top",
+    "name": "Keypad Inlay 0.12mm @BBL A1M",
+    "print_settings_id": "Keypad Inlay 0.12mm @BBL A1M",
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "zig-zag",
+    "top_shell_layers": "5",
+    "type": "process",
+    "version": "02.09.01.70",
+    "wall_loops": "2"
+}

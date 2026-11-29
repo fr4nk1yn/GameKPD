@@ -1,0 +1,74 @@
+{
+    "type": "filament",
+    "name": "AMOLEN PETG Transparent @BBL A1M",
+    "inherits": "Generic PETG @BBL A1M",
+    "from": "User",
+    "instantiation": "true",
+    "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+    ],
+    "filament_settings_id": [
+        "AMOLEN PETG Transparent @BBL A1M"
+    ],
+    "filament_vendor": [
+        "AMOLEN"
+    ],
+    "filament_type": [
+        "PETG"
+    ],
+    "description": "AMOLEN transparent PETG for the glow ring. Hot, slow and lightly cooled so the layers fuse into a clear, evenly glowing wall. Dry it first (65 C, 6 h): wet PETG strings and turns cloudy.",
+    "nozzle_temperature": [
+        "245"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "245"
+    ],
+    "nozzle_temperature_range_low": [
+        "230"
+    ],
+    "nozzle_temperature_range_high": [
+        "255"
+    ],
+    "textured_plate_temp": [
+        "75"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "75"
+    ],
+    "hot_plate_temp": [
+        "75"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "75"
+    ],
+    "filament_max_volumetric_speed": [
+        "6"
+    ],
+    "filament_flow_ratio": [
+        "0.96"
+    ],
+    "filament_density": [
+        "1.27"
+    ],
+    "filament_cost": [
+        "22"
+    ],
+    "fan_min_speed": [
+        "10"
+    ],
+    "fan_max_speed": [
+        "35"
+    ],
+    "overhang_fan_speed": [
+        "60"
+    ],
+    "fan_cooling_layer_time": [
+        "20"
+    ],
+    "filament_retraction_length": [
+        "1"
+    ],
+    "filament_z_hop": [
+        "0.4"
+    ]
+}

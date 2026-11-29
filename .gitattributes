@@ -1,0 +1,9 @@
+* text=auto
+*.bat text eol=crlf
+*.stl binary
+*.3mf binary
+*.FCStd binary
+*.uf2 binary
+*.png binary
+*.npy binary
+*.sh text eol=lf

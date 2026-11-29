@@ -1,0 +1,33 @@
+{
+    "bottom_shell_layers": "4",
+    "brim_type": "outer_only",
+    "brim_width": "4",
+    "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+    ],
+    "description": "v3 keypad top case: upright, organic tree supports under the shell, 4 walls for the screw bosses, scarf seam.",
+    "elefant_foot_compensation": "0.1",
+    "enable_support": "1",
+    "from": "User",
+    "inherits": "0.16mm Optimal @BBL A1M",
+    "instantiation": "true",
+    "name": "Keypad Case 0.16mm @BBL A1M",
+    "outer_wall_speed": [
+        "120"
+    ],
+    "print_settings_id": "Keypad Case 0.16mm @BBL A1M",
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "sparse_infill_density": "20%",
+    "sparse_infill_pattern": "gyroid",
+    "support_interface_top_layers": "2",
+    "support_on_build_plate_only": "0",
+    "support_style": "tree_organic",
+    "support_threshold_angle": "35",
+    "support_top_z_distance": "0.2",
+    "support_type": "tree(auto)",
+    "top_shell_layers": "6",
+    "type": "process",
+    "version": "02.09.01.70",
+    "wall_loops": "4"
+}

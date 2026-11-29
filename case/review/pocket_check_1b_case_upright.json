@@ -1,0 +1,108 @@
+{
+ "support_points": 350457,
+ "keys_affected": 17,
+ "detail": {
+  "K11": {
+   "pocket_pts": 163,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K21": {
+   "pocket_pts": 44,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 5
+  },
+  "K31": {
+   "pocket_pts": 791,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 7
+  },
+  "K41": {
+   "pocket_pts": 106,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 1
+  },
+  "K51": {
+   "pocket_pts": 213,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K12": {
+   "pocket_pts": 477,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K22": {
+   "pocket_pts": 490,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K32": {
+   "pocket_pts": 81,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K42": {
+   "pocket_pts": 2,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K52": {
+   "pocket_pts": 270,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K13": {
+   "pocket_pts": 319,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K23": {
+   "pocket_pts": 92,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K33": {
+   "pocket_pts": 166,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 7
+  },
+  "K43": {
+   "pocket_pts": 16,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "T1": {
+   "pocket_pts": 1201,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "T2": {
+   "pocket_pts": 351,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "T3": {
+   "pocket_pts": 470,
+   "under_ledge_pts": 0,
+   "hole_pts": 0,
+   "interface_pts": 0
+  }
+ }
+}

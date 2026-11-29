@@ -1,0 +1,13 @@
+# Slicer and build scratch
+case/print/_build/
+*.gcode
+*.FCBak
+__pycache__/
+*.pyc
+.venv/
+# Old firmware images kept locally
+*.before-*.uf2
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

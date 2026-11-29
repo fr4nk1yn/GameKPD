@@ -1,0 +1,178 @@
+Downloading pillow (6.9MiB)
+Downloading matplotlib (8.9MiB)
+Downloading fonttools (2.4MiB)
+ Downloaded pillow
+ Downloaded fonttools
+ Downloaded matplotlib
+Installed 15 packages in 1.59s
+{
+ "web_triangles": 1342,
+ "bosses_skipped": [],
+ "ring_relief_mm": [
+  0.0,
+  0.5,
+  0.3,
+  0.3,
+  0.5
+ ],
+ "strip_runs": 1,
+ "strip_run_lengths_mm": [
+  394.1
+ ],
+ "strip_run_starts_xy": [
+  [
+   43.3,
+   24.7
+  ]
+ ],
+ "pilot_depths_mm": [
+  8.0,
+  7.5,
+  8.0,
+  8.0,
+  8.0,
+  8.0
+ ],
+ "standoff_wall_to_screw_mm": [
+  -0.08,
+  -0.05,
+  -0.11,
+  -0.09,
+  -0.13,
+  14.72
+ ],
+ "strip_back_to_thread_mm": [
+  0.42,
+  0.45,
+  0.39,
+  0.41,
+  0.37,
+  15.22
+ ],
+ "ring_min_thickness_mm": 1.4,
+ "tightest_cap_gaps": [
+  [
+   0.98,
+   "K23",
+   "K33"
+  ],
+  [
+   1.45,
+   "K33",
+   "K43"
+  ],
+  [
+   1.47,
+   "K31",
+   "K41"
+  ],
+  [
+   1.51,
+   "T1",
+   "T2"
+  ]
+ ],
+ "cap_vs_case_mm3": 0.0,
+ "switch_vs_case_mm3": 0.0,
+ "switch_vs_base_mm3": 0.0,
+ "switch_vs_ring_mm3": 0.0,
+ "switch_vs_strip_mm3": 0.0,
+ "strip_vs_case_mm3": 0.0,
+ "strip_vs_base_mm3": -0.0,
+ "ring_vs_case_mm3": -0.0,
+ "ring_vs_base_mm3": 0.0,
+ "case_vs_base_mm3": 0.0,
+ "mcu_board_vs_case_mm3": 0.0,
+ "mcu_board_vs_base_mm3": 0.0,
+ "oled_board_vs_case_mm3": 0.0,
+ "oled_vs_switch_mm3": 0.0,
+ "magpads_vs_switch_mm3": 0.0,
+ "rest_vs_keypad_mm3": 0.0,
+ "lowest_switch_pin_above_base": 3.5,
+ "case_pieces": [
+  58351.9,
+  0.0
+ ],
+ "magnets_xy": [
+  [
+   -40.0,
+   -52.1
+  ],
+  [
+   5.8,
+   -37.7
+  ]
+ ],
+ "case_status": "Error.NoError",
+ "case_genus": 24,
+ "size_mm": [
+  144.5,
+  112.8,
+  38.6
+ ],
+ "home_cap_top_above_desk": 34.9,
+ "volumes_cm3": {
+  "case": 58.4,
+  "base": 23.1,
+  "ring": 6.7,
+  "rest": 120.5,
+  "inlay": 0.6
+ },
+ "weight_pocket_cm3": 14.0,
+ "weight_fill_g": 70,
+ "bosses_xy": [
+  [
+   -35.4,
+   14.3
+  ],
+  [
+   -50.9,
+   -5.3
+  ],
+  [
+   -46.3,
+   -29.9
+  ],
+  [
+   69.4,
+   -41.0
+  ],
+  [
+   33.5,
+   20.7
+  ],
+  [
+   32.5,
+   -40.5
+  ]
+ ],
+ "screw": "M3 x 12 pan-head self-tapping (e.g. DIN 7981 / PT), x6",
+ "magnet_span_mm": 48.0,
+ "taper_mm_min_max": [
+  0.01,
+  3.5
+ ],
+ "strip_length_mm": 394,
+ "strip_path_mm": 394.1,
+ "strip_unlit_mm": 34.1,
+ "strip_leds": 57,
+ "strip_max_current_A": 3.42,
+ "usb_centre_above_desk": 9.52,
+ "bean_top_above_desk": 32.9,
+ "magnet_height_above_desk": 16.2,
+ "oled_window_mm": [
+  30.0,
+  13.0,
+  1.0
+ ],
+ "rest_warnings": [],
+ "triangles": {
+  "case": 25964,
+  "base": 14082,
+  "ring": 5314,
+  "inlay": 1446,
+  "badge": 1196,
+  "rest": 4538,
+  "window": 12
+ }
+}

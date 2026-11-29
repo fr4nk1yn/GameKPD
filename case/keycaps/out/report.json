@@ -1,0 +1,106 @@
+{
+ "saddle": {
+  "status": "Error.NoError",
+  "genus": 0,
+  "volume_mm3": 541.9,
+  "size": [
+   18.0,
+   18.0,
+   5.36
+  ]
+ },
+ "homing": {
+  "status": "Error.NoError",
+  "genus": 0,
+  "volume_mm3": 543.6,
+  "size": [
+   18.0,
+   18.0,
+   5.36
+  ]
+ },
+ "thumb": {
+  "status": "Error.NoError",
+  "genus": 0,
+  "volume_mm3": 541.9,
+  "size": [
+   18.0,
+   18.0,
+   5.36
+  ]
+ },
+ "keypad": {
+  "tightest_cap_gaps_pressed": [
+   [
+    1.24,
+    "K23",
+    "K33"
+   ],
+   [
+    1.53,
+    "K33",
+    "K43"
+   ],
+   [
+    1.55,
+    "K31",
+    "K41"
+   ],
+   [
+    1.73,
+    "K32",
+    "K42"
+   ],
+   [
+    1.77,
+    "K42",
+    "K52"
+   ],
+   [
+    2.17,
+    "T1",
+    "T2"
+   ]
+  ],
+  "cap_vs_case_pressed_mm3": 0.0,
+  "min_gap_cap_to_case_mm": 3.24,
+  "home_cap_top_above_desk": 34.9,
+  "variants": {
+   "K11": "saddle",
+   "K21": "saddle",
+   "K31": "saddle",
+   "K41": "saddle",
+   "K51": "saddle",
+   "K12": "saddle",
+   "K22": "saddle",
+   "K32": "homing",
+   "K42": "saddle",
+   "K52": "saddle",
+   "K13": "saddle",
+   "K23": "saddle",
+   "K33": "saddle",
+   "K43": "saddle",
+   "T1": "thumb",
+   "T2": "thumb",
+   "T3": "thumb"
+  }
+ },
+ "counts": {
+  "saddle": 13,
+  "homing": 1,
+  "thumb": 3
+ },
+ "resin_plate": {
+  "caps": 19,
+  "grid": [
+   6,
+   4
+  ],
+  "footprint_mm": [
+   128.0,
+   66.5
+  ],
+  "height_mm": 21.3,
+  "resin_ml": 11.8
+ }
+}

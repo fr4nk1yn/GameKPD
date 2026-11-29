@@ -1,0 +1,66 @@
+{
+ "support_points": 451699,
+ "keys_affected": 10,
+ "detail": {
+  "K21": {
+   "pocket_pts": 566,
+   "under_ledge_pts": 2,
+   "hole_pts": 210,
+   "interface_pts": 0
+  },
+  "K41": {
+   "pocket_pts": 788,
+   "under_ledge_pts": 67,
+   "hole_pts": 515,
+   "interface_pts": 0
+  },
+  "K51": {
+   "pocket_pts": 38,
+   "under_ledge_pts": 37,
+   "hole_pts": 66,
+   "interface_pts": 0
+  },
+  "K12": {
+   "pocket_pts": 684,
+   "under_ledge_pts": 36,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K22": {
+   "pocket_pts": 1008,
+   "under_ledge_pts": 0,
+   "hole_pts": 191,
+   "interface_pts": 0
+  },
+  "K32": {
+   "pocket_pts": 1697,
+   "under_ledge_pts": 73,
+   "hole_pts": 561,
+   "interface_pts": 0
+  },
+  "K42": {
+   "pocket_pts": 466,
+   "under_ledge_pts": 63,
+   "hole_pts": 67,
+   "interface_pts": 0
+  },
+  "K52": {
+   "pocket_pts": 3323,
+   "under_ledge_pts": 56,
+   "hole_pts": 861,
+   "interface_pts": 0
+  },
+  "K13": {
+   "pocket_pts": 1140,
+   "under_ledge_pts": 87,
+   "hole_pts": 0,
+   "interface_pts": 0
+  },
+  "K43": {
+   "pocket_pts": 870,
+   "under_ledge_pts": 8,
+   "hole_pts": 74,
+   "interface_pts": 0
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+    "bottom_shell_layers": "4",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+    ],
+    "description": "v3 underglow ring in AMOLEN transparent PETG: solid (8 walls + 100 % aligned infill) so it diffuses evenly, slow walls so the layers fuse clear, 3 mm brim for the thin loop.",
+    "elefant_foot_compensation": "0.1",
+    "enable_support": "0",
+    "from": "User",
+    "inherits": "0.16mm Optimal @BBL A1M",
+    "inner_wall_speed": [
+        "70"
+    ],
+    "instantiation": "true",
+    "name": "Keypad Glow Ring 0.16mm @BBL A1M",
+    "outer_wall_speed": [
+        "50"
+    ],
+    "print_settings_id": "Keypad Glow Ring 0.16mm @BBL A1M",
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "zig-zag",
+    "top_shell_layers": "6",
+    "type": "process",
+    "version": "02.09.01.70",
+    "wall_loops": "8",
+    "sparse_infill_speed": [
+        "80"
+    ],
+    "internal_solid_infill_speed": [
+        "80"
+    ],
+    "top_surface_pattern": "monotonic",
+    "bottom_surface_pattern": "monotonic"
+}

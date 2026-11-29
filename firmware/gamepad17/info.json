@@ -1,0 +1,21 @@
+{
+    "manufacturer": "Franklyn",
+    "keyboard_name": "gamepad17",
+    "maintainer": "Franklyn",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x0017",
+        "device_version": "1.0.0",
+        "polling_interval": 1
+    },
+    "features": {
+        "bootmagic": true,
+        "nkro": true
+    },
+    "build": {
+        "debounce_type": "asym_eager_defer_pk",
+        "lto": true
+    }
+}
