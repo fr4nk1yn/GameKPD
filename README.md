@@ -17,6 +17,23 @@ A contoured, left-hand gaming keypad with 17 Cherry MX keys, a 0.91" OLED and an
 | [`firmware/`](firmware/) | QMK keyboard `gamepad17` (rev1/rev2 earlier builds, **rev3 = this case**), keymaps, LED effects, diagnostic firmware, Windows build script and prebuilt `.uf2` files | [GPL-2.0-or-later](firmware/LICENSE) |
 | [`case/`](case/) | Parametric Python case model, printable STLs, Bambu Studio projects and presets (A1 mini), resin keycaps (Photon Mono 2), wiring guide, FreeCAD assembly, renders | [CC BY-NC-SA 4.0](case/LICENSE) |
 
+## Build files
+
+Everything needed to build one, without the source. **[Download the build kit (zip)](https://github.com/fr4nk1yn/GameKPD/releases/latest)**, or grab single files:
+
+| Part | Print file | Printer / material |
+|---|---|---|
+| Case (print one) | [`1_case_tilted.3mf`](case/print/projects/1_case_tilted.3mf) (best finish) or [`1b_case_upright.3mf`](case/print/projects/1b_case_upright.3mf) | Bambu A1 mini, PLA Matte |
+| Base | [`2_bottom.3mf`](case/print/projects/2_bottom.3mf) | PLA Matte |
+| Glow ring | [`3_glow_ring.3mf`](case/print/projects/3_glow_ring.3mf) | Transparent PETG |
+| Deck inlay (print one) | [`4_deck_inlay.3mf`](case/print/projects/4_deck_inlay.3mf) (AMS) or [`4b_deck_inlay_single.3mf`](case/print/projects/4b_deck_inlay_single.3mf) | PLA, 2 colours |
+| OLED window + clamp | [`5_oled_window.3mf`](case/print/projects/5_oled_window.3mf), [`8_oled_clamp.3mf`](case/print/projects/8_oled_clamp.3mf) | PLA |
+| Switch fit test (optional) | [`7_switch_coupon.3mf`](case/print/projects/7_switch_coupon.3mf), [`7b_switch_coupon_tilted.3mf`](case/print/projects/7b_switch_coupon_tilted.3mf) | PLA |
+| Keycaps | [`resin_plate_mono2.stl`](case/keycaps/out/resin_plate_mono2.stl) (all 17 + 2 spares), stem test [`stem_fit_test.stl`](case/keycaps/out/stem_fit_test.stl) | Resin (Photon Mono 2) |
+| Firmware | [`gamepad17_rev3_default.uf2`](firmware/gamepad17_rev3_default.uf2) | RP2040-Zero |
+
+Other printers: the plain STLs are in [`case/print/parts/`](case/print/parts/) and the single caps in [`case/keycaps/out/`](case/keycaps/out/). Bambu Studio presets are in [`case/print/presets/`](case/print/presets/).
+
 ## Building one
 
 1. **Print the case:** see [`case/print/README.md`](case/print/README.md). The `.3mf` projects are ready to print.

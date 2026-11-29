@@ -1,7 +1,7 @@
 {
     "manufacturer": "Franklyn",
     "keyboard_name": "gamepad17",
-    "maintainer": "Franklyn",
+    "maintainer": "fr4nk1yn",
     "processor": "RP2040",
     "bootloader": "rp2040",
     "usb": {
